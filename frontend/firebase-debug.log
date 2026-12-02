@@ -1,0 +1,114 @@
+[debug] [2026-11-28T01:42:16.000Z] ----------------------------------------------------------------------
+[debug] [2026-11-28T01:42:16.008Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js --config ../firebase.json emulators:start --only auth --project demo-say-auto --import ../.firebase-auth-data --export-on-exit
+[debug] [2026-11-28T01:42:16.009Z] CLI Version:   15.37.0
+[debug] [2026-11-28T01:42:16.009Z] Platform:      win32
+[debug] [2026-11-28T01:42:16.009Z] Node Version:  v25.3.0
+[debug] [2026-11-28T01:42:16.010Z] Detected Agent: github_copilot_vscode_agent
+[debug] [2026-11-28T01:42:16.010Z] Time:          Sat Nov 28 2026 01:42:16 GMT+0000 (heure moyenne de Greenwich)
+[debug] [2026-11-28T01:42:16.010Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-11-28T01:42:16.045Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  emulators: Starting emulators: auth {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth"}}
+[info] i  emulators: Detected demo project ID "demo-say-auto", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-say-auto\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
+[debug] [2026-11-28T01:42:18.858Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-28T01:42:18.858Z] assigned listening specs for emulators {"user":{"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-11-28T01:42:18.862Z] Write emulator hub locator at C:\Users\hp\AppData\Local\Temp\hub-demo-say-auto.json
+[warn] !  emulators: The Emulator UI is not starting because none of the running emulators have a UI component. {"metadata":{"emulator":{"name":"hub"},"message":"The Emulator UI is not starting because none of the running emulators have a UI component."}}
+[debug] [2026-11-28T01:42:19.441Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┐
+│ Emulator       │ Host:Port      │
+├────────────────┼────────────────┤
+│ Authentication │ 127.0.0.1:9099 │
+└────────────────┴────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-11-28T01:42:20.023Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-11-28T01:42:20.023Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-11-28T01:52:03.355Z] ----------------------------------------------------------------------
+[debug] [2026-11-28T01:52:03.359Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js --config ../firebase.json emulators:start --only auth --project demo-say-auto --import ../.firebase-auth-data --export-on-exit
+[debug] [2026-11-28T01:52:03.359Z] CLI Version:   15.37.0
+[debug] [2026-11-28T01:52:03.359Z] Platform:      win32
+[debug] [2026-11-28T01:52:03.359Z] Node Version:  v25.3.0
+[debug] [2026-11-28T01:52:03.359Z] Detected Agent: github_copilot_vscode_agent
+[debug] [2026-11-28T01:52:03.359Z] Time:          Sat Nov 28 2026 01:52:03 GMT+0000 (heure moyenne de Greenwich)
+[debug] [2026-11-28T01:52:03.359Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  emulators: Starting emulators: auth {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth"}}
+[info] i  emulators: Detected demo project ID "demo-say-auto", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-say-auto\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
+[debug] [2026-11-28T01:52:05.604Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-28T01:52:05.604Z] assigned listening specs for emulators {"user":{"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-11-28T01:52:05.609Z] Found emulator hub locator: {"version":"15.37.0","origins":["http://127.0.0.1:4400","http://[::1]:4400"],"pid":20848}
+[debug] [2026-11-28T01:52:05.609Z] Write emulator hub locator at C:\Users\hp\AppData\Local\Temp\hub-demo-say-auto.json
+[warn] !  emulators: The Emulator UI is not starting because none of the running emulators have a UI component. {"metadata":{"emulator":{"name":"hub"},"message":"The Emulator UI is not starting because none of the running emulators have a UI component."}}
+[debug] [2026-11-28T01:52:06.282Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┐
+│ Emulator       │ Host:Port      │
+├────────────────┼────────────────┤
+│ Authentication │ 127.0.0.1:9099 │
+└────────────────┴────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-11-28T22:38:20.417Z] ----------------------------------------------------------------------
+[debug] [2026-11-28T22:38:20.422Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\bin\firebase.js --config ../firebase.json emulators:start --only auth --project demo-say-auto --import ../.firebase-auth-data --export-on-exit
+[debug] [2026-11-28T22:38:20.422Z] CLI Version:   15.37.0
+[debug] [2026-11-28T22:38:20.423Z] Platform:      win32
+[debug] [2026-11-28T22:38:20.423Z] Node Version:  v25.3.0
+[debug] [2026-11-28T22:38:20.423Z] Detected Agent: github_copilot_vscode_agent
+[debug] [2026-11-28T22:38:20.423Z] Time:          Sat Nov 28 2026 22:38:20 GMT+0000 (heure moyenne de Greenwich)
+[debug] [2026-11-28T22:38:20.423Z] ----------------------------------------------------------------------
+[debug] 
+[info] i  emulators: Starting emulators: auth {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth"}}
+[info] i  emulators: Detected demo project ID "demo-say-auto", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail. {"metadata":{"emulator":{"name":"hub"},"message":"Detected demo project ID \"demo-say-auto\", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail."}}
+[debug] [2026-11-28T22:38:23.984Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-11-28T22:38:23.984Z] assigned listening specs for emulators {"user":{"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-11-28T22:38:23.989Z] Found emulator hub locator: {"version":"15.37.0","origins":["http://127.0.0.1:4400","http://[::1]:4400"],"pid":12756}
+[debug] [2026-11-28T22:38:23.989Z] Write emulator hub locator at C:\Users\hp\AppData\Local\Temp\hub-demo-say-auto.json
+[warn] !  emulators: The Emulator UI is not starting because none of the running emulators have a UI component. {"metadata":{"emulator":{"name":"hub"},"message":"The Emulator UI is not starting because none of the running emulators have a UI component."}}
+[debug] [2026-11-28T22:38:24.609Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┐
+│ Emulator       │ Host:Port      │
+├────────────────┼────────────────┤
+│ Authentication │ 127.0.0.1:9099 │
+└────────────────┴────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[warn] !  TypeError: Cannot read properties of undefined (reading 'tenant')
+    at Proxy.<anonymous> (C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\emulator\auth\server.js:404:46)
+    at C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\promise-breaker\index.js:265:46
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {"metadata":{"emulator":{"name":"auth"},"message":"TypeError: Cannot read properties of undefined (reading 'tenant')\n    at Proxy.<anonymous> (C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\firebase-tools\\lib\\emulator\\auth\\server.js:404:46)\n    at C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\promise-breaker\\index.js:265:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}}
+[warn] !  TypeError: Cannot read properties of undefined (reading 'tenant')
+    at Proxy.<anonymous> (C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\emulator\auth\server.js:404:46)
+    at C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\promise-breaker\index.js:265:46
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {"metadata":{"emulator":{"name":"auth"},"message":"TypeError: Cannot read properties of undefined (reading 'tenant')\n    at Proxy.<anonymous> (C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\firebase-tools\\lib\\emulator\\auth\\server.js:404:46)\n    at C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\promise-breaker\\index.js:265:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}}
+[warn] !  TypeError: Cannot read properties of undefined (reading 'tenant')
+    at Proxy.<anonymous> (C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\emulator\auth\server.js:404:46)
+    at C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\promise-breaker\index.js:265:46
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {"metadata":{"emulator":{"name":"auth"},"message":"TypeError: Cannot read properties of undefined (reading 'tenant')\n    at Proxy.<anonymous> (C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\firebase-tools\\lib\\emulator\\auth\\server.js:404:46)\n    at C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\promise-breaker\\index.js:265:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}}
+[warn] !  TypeError: Cannot read properties of undefined (reading 'tenant')
+    at Proxy.<anonymous> (C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\firebase-tools\lib\emulator\auth\server.js:404:46)
+    at C:\Users\hp\AppData\Local\npm-cache\_npx\7750544ccf494d8b\node_modules\promise-breaker\index.js:265:46
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {"metadata":{"emulator":{"name":"auth"},"message":"TypeError: Cannot read properties of undefined (reading 'tenant')\n    at Proxy.<anonymous> (C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\firebase-tools\\lib\\emulator\\auth\\server.js:404:46)\n    at C:\\Users\\hp\\AppData\\Local\\npm-cache\\_npx\\7750544ccf494d8b\\node_modules\\promise-breaker\\index.js:265:46\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"}}
